@@ -4,7 +4,7 @@
   "private": true,
   "license": "MIT",
   "type": "module",
-  "description": "Full-width single-line spending strip at the sidebar foot (DeepSeek balance and today's estimated model spend); click for cumulative spend, per-model distribution and a seven-day daily usage breakdown by model.",
+  "description": "DSH (DeepSeek Harness) cost widget plugin: full-width single-line sidebar strip showing DeepSeek account balance and today's estimated model spend; click for cumulative spend, per-model cost breakdown and a seven-day daily token usage breakdown.",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ufodba/dsh-Cost.git"
@@ -16,11 +16,23 @@
   "keywords": [
     "dsh",
     "dsh-plugin",
+    "dsh-cost-widget",
     "deepseek-harness",
-    "cost",
-    "usage",
+    "deepseek",
+    "deepseek-plugin",
+    "cost-widget",
+    "cost-tracker",
+    "cost-meter",
+    "llm-cost",
+    "model-cost",
+    "token-usage",
+    "usage-tracker",
+    "usage-monitor",
+    "sidebar-widget",
+    "account-balance",
     "billing",
-    "model-breakdown"
+    "web-ui",
+    "i18n"
   ],
   "exports": {
     ".": "./index.js",
@@ -37,7 +49,8 @@
     "locale/*.json",
     "docs",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "README.en.md"
   ],
   "dsh": {
     "bundle": {
