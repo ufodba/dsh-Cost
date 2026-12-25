@@ -4,7 +4,7 @@
   "private": true,
   "license": "MIT",
   "type": "module",
-  "description": "DSH (DeepSeek Harness) cost widget plugin: full-width single-line sidebar strip showing DeepSeek account balance and today's estimated model spend; click for cumulative spend, per-model cost breakdown and a seven-day daily token usage breakdown.",
+  "description": "DSH 费用插件：左下角显示 DeepSeek 余额与今日已用费用，支持模型费用分布、近 7 天每日用量统计。DeepSeek Harness cost widget plugin with balance, per-model cost breakdown and 7-day usage history.",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ufodba/dsh-Cost.git"
