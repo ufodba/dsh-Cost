@@ -1,0 +1,54 @@
+{
+  "name": "@local/dsh-cost-widget",
+  "version": "1.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Full-width single-line spending strip at the sidebar foot (DeepSeek balance and today's estimated model spend); click for cumulative spend, per-model distribution and a seven-day daily usage breakdown by model.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ufodba/dsh-Cost.git"
+  },
+  "homepage": "https://github.com/ufodba/dsh-Cost#readme",
+  "bugs": {
+    "url": "https://github.com/ufodba/dsh-Cost/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cost",
+    "usage",
+    "billing",
+    "model-breakdown"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "host/cost.js",
+    "host/usage.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

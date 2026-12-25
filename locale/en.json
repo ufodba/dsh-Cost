@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Cost widget",
+    "description": "Shows the DeepSeek account balance and today's estimated model spend in one full-width line at the bottom-left of the sidebar; click to view cumulative spend, per-model cost distribution for today / the last 7 days, and a seven-day daily usage breakdown with per-model cost chips and stacked share bars. Spending is estimated from the model token usage recorded in DSH sessions and published model prices; the balance comes from the current DeepSeek model API account (official balance endpoint), falling back to the DSH signed-in account or the last recorded balance snapshot. No other billing plugin is required.",
+    "detail": "docs/DETAIL.md"
+  }
+}

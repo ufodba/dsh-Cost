@@ -1,0 +1,5 @@
+# Cost widget bundle: one Host row serving the snapshot route and one Client
+# module registering the sidebar-foot cost card and its detail popover.
+- insert:
+    - id: cost-widget
+      name: '@local/dsh-cost-widget'

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="cwIconWallet" x1="7" y1="11" x2="29" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6FA8F8"/>
+      <stop offset="1" stop-color="#3F7BE6"/>
+    </linearGradient>
+    <linearGradient id="cwIconCoin" x1="6" y1="5" x2="16" y2="16" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD77A"/>
+      <stop offset="1" stop-color="#F2A92C"/>
+    </linearGradient>
+  </defs>
+  <path d="M7 14.2C7 11.882 8.882 10 11.2 10h13.6C27.118 10 29 11.882 29 14.2V16h1.3c.94 0 1.7.76 1.7 1.7v6.6c0 .94-.76 1.7-1.7 1.7H29v1.8c0 2.318-1.882 4.2-4.2 4.2H11.2C8.882 32 7 30.118 7 27.8V14.2Z" fill="url(#cwIconWallet)"/>
+  <path d="M23.5 17.5h8.5v7h-8.5a3.5 3.5 0 0 1 0-7Z" fill="#BBD8FF"/>
+  <circle cx="24.4" cy="21" r="1.45" fill="#2F6BE0"/>
+  <circle cx="11.5" cy="9.5" r="5.7" fill="url(#cwIconCoin)" stroke="#FFFFFF" stroke-width="1.4"/>
+  <path d="M8.9 7.1 11.5 10l2.6-2.9M8.8 10.9h5.4M8.8 13.1h5.4M11.5 10v4.2" stroke="#9A5B00" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

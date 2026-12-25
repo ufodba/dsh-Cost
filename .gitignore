@@ -1,0 +1,20 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+
+# Local runtime / editor files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Never commit credentials or local profile data
+.env
+.env.*
+*.pem
+*.key
