@@ -6,11 +6,9 @@ DSH 侧边栏左下角的费用卡片：默认以一行占满父区域宽度，�
 
 ## 界面预览
 
-<p align="center">
-  <img src="docs/assets/cost-widget.png" alt="费用小组件界面预览：费用概览、账号余额、模型分布以及带模型费用标签的近 7 天每日使用情况" width="420" />
-</p>
+![费用小组件界面预览：费用概览、账号余额、模型分布以及带模型费用标签的近 7 天每日使用情况](https://cdn.jsdelivr.net/gh/ufodba/dsh-Cost@main/docs/assets/cost-widget.png)
 
-<p align="center"><sub>费用概览面板与左下角单行费用卡片</sub></p>
+<p align="center"><sub>费用概览面板与左下角单行费用卡片 · <a href="https://cdn.jsdelivr.net/gh/ufodba/dsh-Cost@main/docs/assets/cost-widget.png">在新窗口查看原图</a></sub></p>
 
 - 中文详情：[docs/DETAIL.zh.md](docs/DETAIL.zh.md)
 - English details: [docs/DETAIL.md](docs/DETAIL.md)
