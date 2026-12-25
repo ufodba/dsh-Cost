@@ -4,6 +4,14 @@
 
 DSH 侧边栏左下角的费用卡片：默认以一行占满父区域宽度，显示 DeepSeek 账号余额与今日模型已用费用。点击查看累计总费用、今日/近 7 天模型费用分布，以及近 7 天每日使用情况（每天带模型费用明细与分色占比条）。
 
+## 界面预览
+
+<p align="center">
+  <img src="docs/assets/cost-widget.png" alt="费用小组件界面预览：费用概览、账号余额、模型分布以及带模型费用标签的近 7 天每日使用情况" width="420" />
+</p>
+
+<p align="center"><sub>费用概览面板与左下角单行费用卡片</sub></p>
+
 - 中文详情：[docs/DETAIL.zh.md](docs/DETAIL.zh.md)
 - English details: [docs/DETAIL.md](docs/DETAIL.md)
 
@@ -21,5 +29,6 @@ DSH 侧边栏左下角的费用卡片：默认以一行占满父区域宽度，�
 | `client.js` | 左下角卡片、详情弹层、自动刷新与样式 |
 | `locale/*.json` | 插件管理器的中英文标题、描述与详情入口 |
 | `icon.svg` | 插件图标 |
+| `docs/assets/cost-widget.png` | README 界面预览截图 |
 
 费用与用量仅在本机读取和汇总；唯一的对外请求是向 DeepSeek 官方余额接口查询账号余额。费用为估算值，实际扣费以 DeepSeek 平台账单为准。
