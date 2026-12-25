@@ -8,6 +8,8 @@
 
 如果你正在寻找：DSH 费用插件、DeepSeek Harness 余额显示、DeepSeek API 余额监控、DeepSeek token 用量与花费统计、多模型费用对比、大模型成本追踪（LLM cost tracker）或侧边栏用量仪表盘，这个项目就是为此而做的。
 
+**English overview:** `dsh-Cost` is an open-source **DeepSeek Harness cost widget plugin** for the DSH sidebar — a local-first **LLM cost tracker and token usage monitor** that shows DeepSeek account balance, today's model spend, per-model cost breakdown, and a seven-day usage dashboard. [Read the English README →](README.en.md)
+
 ## 界面预览
 
 ![费用小组件界面预览：费用概览、账号余额、模型分布以及带模型费用标签的近 7 天每日使用情况](https://cdn.jsdelivr.net/gh/ufodba/dsh-Cost@main/docs/assets/cost-widget-preview.png)
